@@ -1,0 +1,9 @@
+{"id": "q001", "query": "AL.21 报警怎么处理", "gold": [4, 5], "type": "fault_code"}
+{"id": "q002", "query": "AL.22 欠压是什么原因", "gold": [6], "type": "fault_code"}
+{"id": "q003", "query": "电机转起来嗡嗡响还发烫", "gold": [7], "type": "semantic"}
+{"id": "q004", "query": "6205 轴承的额定动载荷是多少", "gold": [9, 8], "type": "param"}
+{"id": "q005", "query": "过载保护阈值默认多少", "gold": [10], "type": "param"}
+{"id": "q006", "query": "散热器多久清理一次", "gold": [11], "type": "semantic"}
+{"id": "q007", "query": "这台设备的保修期多久", "gold": [], "type": "negative"}
+{"id": "q008", "query": "备件价格是多少", "gold": [], "type": "negative"}
+{"id": "q009", "query": "怎么申请售后服务", "gold": [], "type": "negative"}

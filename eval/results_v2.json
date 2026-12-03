@@ -1,0 +1,530 @@
+[
+  {
+    "name": "A_vec_only",
+    "hit5": 0.45,
+    "mrr10": 0.2225,
+    "refuse_acc": null,
+    "by_type": {
+      "fault_code": 0.5,
+      "semantic": 0.375
+    },
+    "details": [
+      {
+        "id": "q001",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 4
+      },
+      {
+        "id": "q002",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q003",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q004",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 3
+      },
+      {
+        "id": "q005",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 10
+      },
+      {
+        "id": "q006",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 3
+      },
+      {
+        "id": "q007",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 5
+      },
+      {
+        "id": "q008",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q009",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q010",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q011",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q012",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 2
+      },
+      {
+        "id": "q013",
+        "type": "semantic",
+        "hit5": 0.0,
+        "rank": 10
+      },
+      {
+        "id": "q014",
+        "type": "semantic",
+        "hit5": 0.0,
+        "rank": 10
+      },
+      {
+        "id": "q015",
+        "type": "semantic",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q016",
+        "type": "semantic",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q017",
+        "type": "semantic",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q018",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 5
+      },
+      {
+        "id": "q019",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 3
+      },
+      {
+        "id": "q020",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "name": "B_hybrid",
+    "hit5": 0.7,
+    "mrr10": 0.44666666666666666,
+    "refuse_acc": null,
+    "by_type": {
+      "fault_code": 0.5833333333333334,
+      "semantic": 0.875
+    },
+    "details": [
+      {
+        "id": "q001",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q002",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 5
+      },
+      {
+        "id": "q003",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q004",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q005",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 2
+      },
+      {
+        "id": "q006",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 6
+      },
+      {
+        "id": "q007",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q008",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q009",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q010",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q011",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 10
+      },
+      {
+        "id": "q012",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 4
+      },
+      {
+        "id": "q013",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 2
+      },
+      {
+        "id": "q014",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 4
+      },
+      {
+        "id": "q015",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 5
+      },
+      {
+        "id": "q016",
+        "type": "semantic",
+        "hit5": 0.0,
+        "rank": 10
+      },
+      {
+        "id": "q017",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 3
+      },
+      {
+        "id": "q018",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 3
+      },
+      {
+        "id": "q019",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q020",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "name": "C_hybrid_parent",
+    "hit5": 0.7,
+    "mrr10": 0.44722222222222224,
+    "refuse_acc": null,
+    "by_type": {
+      "fault_code": 0.5833333333333334,
+      "semantic": 0.875
+    },
+    "details": [
+      {
+        "id": "q001",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q002",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 5
+      },
+      {
+        "id": "q003",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q004",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q005",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 2
+      },
+      {
+        "id": "q006",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 6
+      },
+      {
+        "id": "q007",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q008",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q009",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q010",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q011",
+        "type": "fault_code",
+        "hit5": 0.0,
+        "rank": 9
+      },
+      {
+        "id": "q012",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 4
+      },
+      {
+        "id": "q013",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 2
+      },
+      {
+        "id": "q014",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 4
+      },
+      {
+        "id": "q015",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 5
+      },
+      {
+        "id": "q016",
+        "type": "semantic",
+        "hit5": 0.0,
+        "rank": 10
+      },
+      {
+        "id": "q017",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 3
+      },
+      {
+        "id": "q018",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 3
+      },
+      {
+        "id": "q019",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q020",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "name": "D_full",
+    "hit5": 0.85,
+    "mrr10": 0.7166666666666667,
+    "refuse_acc": 0.7333333333333333,
+    "by_type": {
+      "fault_code": 1.0,
+      "semantic": 0.625
+    },
+    "details": [
+      {
+        "id": "q001",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q002",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q003",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q004",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q005",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q006",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q007",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 2
+      },
+      {
+        "id": "q008",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 2
+      },
+      {
+        "id": "q009",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q010",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q011",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 3
+      },
+      {
+        "id": "q012",
+        "type": "fault_code",
+        "hit5": 1.0,
+        "rank": 2
+      },
+      {
+        "id": "q013",
+        "type": "semantic",
+        "hit5": 0.0,
+        "rank": 6
+      },
+      {
+        "id": "q014",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 3
+      },
+      {
+        "id": "q015",
+        "type": "semantic",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q016",
+        "type": "semantic",
+        "hit5": 0.0,
+        "rank": 0
+      },
+      {
+        "id": "q017",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q018",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q019",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 1
+      },
+      {
+        "id": "q020",
+        "type": "semantic",
+        "hit5": 1.0,
+        "rank": 1
+      }
+    ]
+  }
+]

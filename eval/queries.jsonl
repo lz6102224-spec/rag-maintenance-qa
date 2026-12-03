@@ -1,0 +1,35 @@
+{"query": "F07011 报出来了怎么清", "gold": [8133, 8134], "type": "fault_code", "section": "4.2 故障和报警列表", "doc_id": "g120", "id": "q001", "gold_parents": [2977], "query_original": "F07011 报警是什么原因，怎么处理"}
+{"query": "设备报 F07860 是什么问题", "gold": [8203], "type": "fault_code", "section": "4.2 故障和报警列表", "doc_id": "g120", "id": "q002", "gold_parents": [2992], "query_original": "F07860 报警是什么原因，怎么处理"}
+{"query": "出现 A07926 报警怎么处理", "gold": [8229], "type": "fault_code", "section": "4.2 故障和报警列表", "doc_id": "g120", "id": "q003", "gold_parents": [2997], "query_original": "A07926 报警是什么原因，怎么处理"}
+{"query": "A07910 一直不消是什么原因", "gold": [8222], "type": "fault_code", "section": "4.2 故障和报警列表", "doc_id": "g120", "id": "q004", "gold_parents": [2995], "query_original": "A07910 报警是什么原因，怎么处理"}
+{"query": "F07862 故障怎么排查", "gold": [8205], "type": "fault_code", "section": "4.2 故障和报警列表", "doc_id": "g120", "id": "q005", "gold_parents": [2992], "query_original": "F07862 报警是什么原因，怎么处理"}
+{"query": "V90 报 F52984 是什么意思", "gold": [11027], "type": "fault_code", "section": "11.2 故障报警列表", "doc_id": "v90", "id": "q006", "gold_parents": [4323], "query_original": "F52984 报警是什么原因，怎么处理"}
+{"query": "A05000 报警是什么情况", "gold": [8125, 8126, 8294], "type": "fault_code", "section": "4.2 故障和报警列表", "doc_id": "g120", "id": "q007", "gold_parents": [2975, 3012], "query_original": "A05000 报警是什么原因，怎么处理"}
+{"query": "驱动器报 A52901 怎么解决", "gold": [11054], "type": "fault_code", "section": "11.2 故障报警列表", "doc_id": "v90", "id": "q008", "gold_parents": [4336], "query_original": "A52901 报警是什么原因，怎么处理"}
+{"query": "A7461 是什么意思", "gold": [11040], "type": "fault_code", "section": "11.2 故障报警列表", "doc_id": "v90", "id": "q009", "gold_parents": [4330], "query_original": "A7461 报警是什么原因，怎么处理"}
+{"query": "F7491 故障出现后怎么处理", "gold": [10993, 10994], "type": "fault_code", "section": "11.2 故障报警列表", "doc_id": "v90", "id": "q010", "gold_parents": [4307], "query_original": "F7491 报警是什么原因，怎么处理"}
+{"query": "报了 A7585 是什么原因", "gold": [11048], "type": "fault_code", "section": "11.2 故障报警列表", "doc_id": "v90", "id": "q011", "gold_parents": [4334], "query_original": "A7585 报警是什么原因，怎么处理"}
+{"query": "F1910 一直报警怎么清掉", "gold": [10971], "type": "fault_code", "section": "11.2 故障报警列表", "doc_id": "v90", "id": "q012", "gold_parents": [4297], "query_original": "F1910 报警是什么原因，怎么处理"}
+{"query": "ACS580 现在报的故障代码在哪个参数里看", "gold": [883, 884, 885], "type": "semantic", "section": "04 警告和故障信息", "doc_id": "acs580", "id": "q013", "gold_parents": [227], "query_original": "警告和故障信息 怎么处理"}
+{"query": "泵的输送流量太小，可能是什么原因", "gold": [3669, 3670, 3671], "type": "semantic", "section": "8 故障：原因和故障排除", "doc_id": "etanorm_rsy", "id": "q014", "gold_parents": [1486], "query_original": "故障：原因和故障排除 怎么处理"}
+{"query": "G120 出故障的时候怎么提示出来", "gold": [7992, 7993], "type": "semantic", "section": "4.1 故障和报警一览", "doc_id": "g120", "id": "q015", "gold_parents": [2935], "query_original": "故障和报警一览 怎么处理"}
+{"query": "变频器显示内部软件错误，是哪个故障码", "gold": [8027, 8028, 8029], "type": "semantic", "section": "4.2 故障和报警列表", "doc_id": "g120", "id": "q016", "gold_parents": [2952], "query_original": "故障和报警列表 怎么处理"}
+{"query": "泵在转但是不出水，是哪里出问题了", "gold": [9532, 9533, 9534], "type": "semantic", "section": "8 故障： 故障原因和故障排除", "doc_id": "upa", "id": "q017", "gold_parents": [3447], "query_original": "故障： 故障原因和故障排除 怎么处理"}
+{"query": "V90 的振动测试标准是什么", "gold": [9925, 9926, 9927], "type": "semantic", "section": "9 Hz 至 200 Hz：1 g 振动", "doc_id": "v90", "id": "q018", "gold_parents": [3596], "query_original": "Hz 至 200 Hz：1 g 振动 怎么处理"}
+{"query": "电机低速转的时候有振动，调哪个参数能压下去", "gold": [10714, 10715], "type": "semantic", "section": "9.7 低频振动抑制", "doc_id": "v90", "id": "q019", "gold_parents": [4157], "query_original": "低频振动抑制 怎么处理"}
+{"query": "V90 的故障怎么复位", "gold": [10964, 10965], "type": "semantic", "section": "11.2 故障报警列表", "doc_id": "v90", "id": "q020", "gold_parents": [4293], "query_original": "故障报警列表 怎么处理"}
+{"id": "q021", "query": "这台设备的保修期多久", "gold": [], "type": "negative", "gold_parents": []}
+{"id": "q022", "query": "备件价格是多少", "gold": [], "type": "negative", "gold_parents": []}
+{"id": "q023", "query": "厂家的售后服务电话是多少", "gold": [], "type": "negative", "gold_parents": []}
+{"id": "q024", "query": "怎么申请上门维修", "gold": [], "type": "negative", "gold_parents": []}
+{"id": "q025", "query": "设备的出厂日期在哪里看", "gold": [], "type": "negative", "gold_parents": []}
+{"id": "q026", "query": "有没有配套的上位机软件下载", "gold": [], "type": "negative", "gold_parents": []}
+{"id": "q027", "query": "这台设备符合哪个国家标准", "gold": [], "type": "negative", "gold_parents": []}
+{"id": "q028", "query": "代理商联系方式", "gold": [], "type": "negative", "gold_parents": []}
+{"id": "q029", "query": "发票怎么开", "gold": [], "type": "negative", "gold_parents": []}
+{"id": "q030", "query": "有没有培训课程", "gold": [], "type": "negative", "gold_parents": []}
+{"id": "q031", "query": "设备重量是多少", "gold": [], "type": "negative", "gold_parents": []}
+{"id": "q032", "query": "包装尺寸多大", "gold": [], "type": "negative", "gold_parents": []}
+{"id": "q033", "query": "可以租用吗", "gold": [], "type": "negative", "gold_parents": []}
+{"id": "q034", "query": "二手设备怎么估价", "gold": [], "type": "negative", "gold_parents": []}
+{"id": "q035", "query": "设备颜色有几种", "gold": [], "type": "negative", "gold_parents": []}
