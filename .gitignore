@@ -3,6 +3,9 @@ __pycache__/
 .venv/
 venv/
 
+# 本机配置：run.sh / run.cmd 从中读取 Python 解释器路径
+.env.local
+
 # 数据与索引不入库：体积大，且可由脚本重建
 data/_backup*/
 data/raw/*.pdf

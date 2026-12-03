@@ -43,7 +43,24 @@ uvicorn app.main:app --port 8000
 ./run.sh scripts/search_cli.py "AL.21 报警怎么处理"
 ```
 
-脚本第一行写死了本机 venv 的解释器路径，换机器时改那一行即可。也可以自己建 `.venv` 后把路径指过去。
+脚本按以下顺序查找解释器，**不需要改脚本本身**：
+
+1. `$PY` 环境变量
+2. `.env.local`（已被 gitignore，不会入库）
+3. 项目内 `.venv/bin/python`（Windows 为 `.venv\Scripts\python.exe`）
+4. `PATH` 里的 `python3` / `python`
+
+如果你的 `python` 和 `pip` 指向不同环境，在项目根目录建一个 `.env.local` 写死正确路径即可：
+
+```bash
+# run.sh 用这个格式
+PY=C:/path/to/python.exe
+
+# run.cmd 用这个格式
+set "PY=C:\path\to\python.exe"
+```
+
+没有 `.env.local` 时走 `.venv` 或系统 `python`，所以别人 clone 下来不用做任何配置。
 
 ## 架构
 
