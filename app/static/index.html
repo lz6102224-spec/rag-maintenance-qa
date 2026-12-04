@@ -177,6 +177,18 @@ function render(d) {
     citesEl.appendChild(det);
   });
 }
+
+// 支持 ?q=... 直接带问题打开：便于分享具体问答，也便于截图。
+// 示例：/?q=F52984 是什么故障
+const preset = new URLSearchParams(location.search).get('q');
+if (preset && preset.trim()) {
+  q.value = preset.trim();
+  ask().then(() => {
+    // 自动展开首条引用，让页面上直接看得到原文
+    const first = citesEl.querySelector('details');
+    if (first) first.open = true;
+  });
+}
 </script>
 </body>
 </html>
