@@ -10,7 +10,7 @@
 {"query": "F7491 故障出现后怎么处理", "gold": [10993, 10994], "type": "fault_code", "section": "11.2 故障报警列表", "doc_id": "v90", "id": "q010", "gold_parents": [4307], "query_original": "F7491 报警是什么原因，怎么处理"}
 {"query": "报了 A7585 是什么原因", "gold": [11048], "type": "fault_code", "section": "11.2 故障报警列表", "doc_id": "v90", "id": "q011", "gold_parents": [4334], "query_original": "A7585 报警是什么原因，怎么处理"}
 {"query": "F1910 一直报警怎么清掉", "gold": [10971], "type": "fault_code", "section": "11.2 故障报警列表", "doc_id": "v90", "id": "q012", "gold_parents": [4297], "query_original": "F1910 报警是什么原因，怎么处理"}
-{"query": "ACS580 现在报的故障代码在哪个参数里看", "gold": [883, 884, 885], "type": "semantic", "section": "04 警告和故障信息", "doc_id": "acs580", "id": "q013", "gold_parents": [227], "query_original": "警告和故障信息 怎么处理"}
+{"query": "ACS580 现在报的故障代码在哪个参数里看", "gold": [883, 884, 885], "type": "semantic", "section": "04 警告和故障信息", "doc_id": "acs580", "id": "q013", "gold_parents": [227, 78], "query_original": "警告和故障信息 怎么处理", "gold_note": "补 p71：该页写明「按信息可查看故障发生时存储的故障代码…参数值 05.80」，同样回答该问题"}
 {"query": "泵的输送流量太小，可能是什么原因", "gold": [3669, 3670, 3671], "type": "semantic", "section": "8 故障：原因和故障排除", "doc_id": "etanorm_rsy", "id": "q014", "gold_parents": [1486], "query_original": "故障：原因和故障排除 怎么处理"}
 {"query": "G120 出故障的时候怎么提示出来", "gold": [7992, 7993], "type": "semantic", "section": "4.1 故障和报警一览", "doc_id": "g120", "id": "q015", "gold_parents": [2935], "query_original": "故障和报警一览 怎么处理"}
 {"query": "变频器显示内部软件错误，是哪个故障码", "gold": [8027, 8028, 8029], "type": "semantic", "section": "4.2 故障和报警列表", "doc_id": "g120", "id": "q016", "gold_parents": [2952], "query_original": "故障和报警列表 怎么处理"}

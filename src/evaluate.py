@@ -12,10 +12,11 @@ from src import config
 from src.retrieve import Retriever
 
 CONFIGS = {
-    "A_vec_only": {"use_bm25": False, "use_rerank": False, "use_parent": False},
-    "B_hybrid": {"use_bm25": True, "use_rerank": False, "use_parent": False},
-    "C_hybrid_parent": {"use_bm25": True, "use_rerank": False, "use_parent": True},
-    "D_full": {"use_bm25": True, "use_rerank": True, "use_parent": True},
+    "A_vec_only": {"use_bm25": False, "use_rerank": False, "use_parent": False, "use_rewrite": False},
+    "B_hybrid": {"use_bm25": True, "use_rerank": False, "use_parent": False, "use_rewrite": False},
+    "C_hybrid_parent": {"use_bm25": True, "use_rerank": False, "use_parent": True, "use_rewrite": False},
+    "D_full": {"use_bm25": True, "use_rerank": True, "use_parent": True, "use_rewrite": False},
+    "E_rewrite": {"use_bm25": True, "use_rerank": True, "use_parent": True, "use_rewrite": True},
 }
 
 

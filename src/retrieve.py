@@ -1,6 +1,7 @@
-"""检索链路：双路召回 -> RRF 融合 -> 重排 -> top-n。
+"""检索链路：查询改写 -> 双路召回 -> RRF 融合 -> 重排 -> top-n。
 
-对外只暴露 Retriever.search()，三个开关用于消融实验：
+对外只暴露 Retriever.search()，四个开关用于消融实验：
+    use_rewrite 是否把口语查询扩展到手册术语（只作用于 BM25 一路）
     use_bm25    是否启用 BM25 一路
     use_rerank  是否启用重排
     use_parent  是否把子块回填成父块（不影响检索结果，只影响返回内容）
@@ -15,6 +16,7 @@ import numpy as np
 
 from src import config
 from src.embed import get_device, load_model, tokenize
+from src.rewrite import expand_query
 
 
 def rrf_fuse(rankings: list[list[tuple[int, float]]], k: int = 60) -> list[tuple[int, float]]:
@@ -27,10 +29,17 @@ def rrf_fuse(rankings: list[list[tuple[int, float]]], k: int = 60) -> list[tuple
 
 
 class Retriever:
-    def __init__(self, use_bm25: bool = True, use_rerank: bool = True, use_parent: bool = True):
+    def __init__(
+        self,
+        use_bm25: bool = True,
+        use_rerank: bool = True,
+        use_parent: bool = True,
+        use_rewrite: bool = True,
+    ):
         self.use_bm25 = use_bm25
         self.use_rerank = use_rerank
         self.use_parent = use_parent
+        self.use_rewrite = use_rewrite
 
         self.model = None
         self.reranker = None
@@ -94,7 +103,10 @@ class Retriever:
 
         rankings = [self._search_vec(query, config.K_VEC)]
         if self.use_bm25:
-            bm = self._search_bm25(query, config.K_BM25)
+            # BM25 只吃字面，把口语扩展成手册术语能显著提高召回；
+            # 向量那一路仍用原句，塞进术语会让句向量偏移。
+            bm_query = expand_query(query) if self.use_rewrite else query
+            bm = self._search_bm25(bm_query, config.K_BM25)
             if bm:
                 rankings.append(bm)
 
