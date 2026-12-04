@@ -5,7 +5,9 @@ sentence-transformers>=3.0
 faiss-cpu>=1.8
 rank-bm25>=0.2.2
 jieba>=0.42
-PyMuPDF>=1.24
+# PyMuPDF 锁 2.0 以下：2.x 改了表格提取的弱引用行为，
+# to_markdown() 会抛 ReferenceError，且解析结果与本文档的评估数字不再可比。
+PyMuPDF>=1.24,<2.0
 fastapi>=0.115
 uvicorn>=0.30
 numpy>=1.26

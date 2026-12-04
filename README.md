@@ -17,28 +17,32 @@
 ## 快速开始
 
 ```bash
-# 1. 装依赖（PyTorch 需单独装 cu128 构建，RTX 50 系必需）
-pip install torch --index-url https://download.pytorch.org/whl/cu128
-pip install -r requirements.txt
+# 0. 建虚拟环境（依赖隔离；之后所有命令都走 run.sh / run.cmd）
+python -m venv .venv
+source .venv/Scripts/activate          # Windows CMD: .venv\Scripts\activate
+
+# 1. 装依赖。torch 必须先进，否则 sentence-transformers 会带一个 CPU 版把它覆盖掉
+./run.sh -m pip install torch --index-url https://download.pytorch.org/whl/cu128
+./run.sh -m pip install -r requirements.txt
 
 # 2. 放手册到 data/raw/（或先跑样例）
-python scripts/make_sample_pdf.py
+./run.sh scripts/make_sample_pdf.py
 
 # 3. 建库：解析 -> 切分 -> 索引
-python scripts/build_index.py
+./run.sh scripts/build_index.py
 
 # 4. 检索
-python scripts/search_cli.py "AL.21 报警怎么处理"
+./run.sh scripts/search_cli.py "AL.21 报警怎么处理"
 
 # 5. 起服务
-uvicorn app.main:app --port 8000
+./run.sh -m uvicorn app.main:app --port 8000
 ```
 
 首次运行会下载 bge-m3（约 2.2GB）与 bge-reranker-v2-m3（约 2.3GB）。国内网络可先设 `HF_ENDPOINT=https://hf-mirror.com`。
 
 ### 关于 Python 解释器
 
-本机 `python` 和 `pip` 可能指向不同环境（一个是基础解释器，一个是虚拟环境），导致装完包却 import 不到。项目根目录提供了 `run.cmd` / `run.sh` 作为统一入口：
+推荐在项目根目录建 `.venv`，`run.cmd` / `run.sh` 会自动找到它。但本机 `python` 和 `pip` 仍可能指向不同环境（一个是基础解释器，一个是虚拟环境），导致装完包却 import 不到。所以所有命令统一从 `run.cmd` / `run.sh` 进：
 
 ```bash
 ./run.sh scripts/build_index.py
@@ -52,7 +56,7 @@ uvicorn app.main:app --port 8000
 3. 项目内 `.venv/bin/python`（Windows 为 `.venv\Scripts\python.exe`）
 4. `PATH` 里的 `python3` / `python`
 
-如果你的 `python` 和 `pip` 指向不同环境，在项目根目录建一个 `.env.local` 写死正确路径即可：
+`.venv` 是推荐做法，`.env.local` 只在无法建虚拟环境时当兜底——写死一个绝对路径即可：
 
 ```bash
 # run.sh 用这个格式
@@ -62,7 +66,7 @@ PY=C:/path/to/python.exe
 set "PY=C:\path\to\python.exe"
 ```
 
-没有 `.env.local` 时走 `.venv` 或系统 `python`，所以别人 clone 下来不用做任何配置。
+注意 `.env.local` 的优先级高于 `.venv`：建好 `.venv` 后要把它删掉，否则仍然用 `.env.local` 里的路径。
 
 ## 架构
 

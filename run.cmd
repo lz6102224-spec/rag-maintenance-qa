@@ -1,14 +1,18 @@
 @echo off
-REM 统一入口：所有命令用 run.cmd 调用，避免 python / pip 指向不同解释器。
+REM Unified entry point. Always call through run.cmd / run.sh so that
+REM python and pip resolve to the same interpreter.
 REM
-REM 解释器查找顺序：
-REM   1. 已设置的 PY 环境变量
-REM   2. .env.local（不入库），内容形如  set "PY=C:\path\to\python.exe"
-REM   3. .venv\Scripts\python.exe
-REM   4. PATH 里的 python
+REM Interpreter lookup order:
+REM   1. PY environment variable (explicit override)
+REM   2. .env.local (not committed), e.g.  set "PY=C:\path\to\python.exe"
+REM   3. .venv\Scripts\python.exe  (project virtualenv)
+REM   4. python on PATH
 REM
-REM 本机若 python 与 pip 指向不同环境，把正确的解释器写进 .env.local 即可，
-REM 不必修改本文件。
+REM If python and pip point to different environments on your machine,
+REM write the correct interpreter into .env.local instead of editing this file.
+REM
+REM NOTE: keep this file ASCII-only. Chinese comments get mangled under the
+REM GBK code page, and cmd can end up executing fragments of a REM line.
 
 setlocal
 
