@@ -19,7 +19,6 @@ data/bm25.pkl
 # 保留目录占位
 !data/raw/.gitkeep
 
-eval/results.json
 .DS_Store
 .idea/
 .vscode/
